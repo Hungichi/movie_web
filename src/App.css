@@ -1,0 +1,181 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #000000;
+  color: white;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Đảm bảo body chiếm ít nhất chiều cao của viewport */
+}
+
+.app {
+  width: 100%;
+  max-width: 1200px; 
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #1a1a1a; 
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column; /* Đảm bảo các phần tử trong app được sắp xếp theo chiều dọc */
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #151515; 
+  padding: 20px 40px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.navbar .logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar .nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.navbar .search-bar {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .search-bar input {
+  padding: 8px 10px;
+  border-radius: 20px;
+  border: none;
+  background-color: #333;
+  color: white;
+  font-size: 14px;
+}
+
+.explore-header {
+  margin: 20px 0;
+  text-align: left; 
+  margin-left: 40px; 
+}
+
+.explore-header h2,
+.explore-header h6 {
+  margin: 0;
+}
+
+.explore-header h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.explore-header h6 {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #ddd;
+}
+
+.explore-section {
+  margin: 40px 0;
+  display: flex;
+  justify-content: center;
+
+}
+
+.explore-banner {
+  height: 300px;
+  width: 100%;
+  max-width: 1000px;
+  background-color: #232323;
+  color: white;
+  padding: 40px 20px;
+  border-radius: 10px;
+  background-image: url('/wheather.png'); 
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.explore-banner h2 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.explore-banner p {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #ddd;
+  max-width: 800px;
+}
+
+.new-release-section {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.new-release-section h3 {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.movie-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.movie-card {
+  width: 200px;
+  box-sizing: border-box;
+  text-align: center;
+  margin: 5px;
+  padding: 15px;
+  background-color: #222;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-image {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.movie-card h3 {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+.movie-card p {
+  color: #bbb;
+  font-size: 0.9rem;
+}
+
+.movie-detail {
+  margin-top: 40px;
+}
+
+.movie-detail img {
+  width: 250px;
+  border-radius: 10px;
+}
